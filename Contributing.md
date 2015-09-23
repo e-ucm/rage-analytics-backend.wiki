@@ -1,7 +1,7 @@
 Contributing to rage-analytics-backend is easy:
 
-    * Fork rage-analytics-backend on http://github.com/e-ucm/rage-analytics-backend
-    * Hack away and send a pull request on Github!
+* Fork rage-analytics-backend on http://github.com/e-ucm/rage-analytics-backend
+* Hack away and send a pull request on Github!
 
 ### Running & Testing ###
 
@@ -9,9 +9,9 @@ After forking the repository you must execute the following command:
     `npm install && npm run fast-setup && npm run gen-apidoc`.
 
 This will generate the necessary configuration files for running and testing the module.
-    In order to check if everything works properly you must have [MongoDB](https://www.mongodb.org/) daemon running and only then execute `npm test`. If all tests have successfully passed, you can launch the service with `npm start` and check out `http://localhost:3300`. 
+In order to check if everything works properly you must have [MongoDB](https://www.mongodb.org/) daemon running and only then execute `npm test`. If all tests have successfully passed, you can launch the service with `npm start` and check out `http://localhost:3300`. 
 
-    You should take a look at a more detailed [deployment guide](https://github.com/e-ucm/rage-analytics-backend/wiki/Deployment).
+You should take a look at a more detailed [deployment guide](https://github.com/e-ucm/rage-analytics-backend/wiki/Deployment).
 
 ### API Changes & Additions ###
 
@@ -38,7 +38,7 @@ A few things we'd rather not like to see:
 
 If you modify an existing file, follow the style of the code in there.
 
-    If you create a new JavaScript file, please add at least some documentation that explains the usage and scope of the file. You can omit documentation for methods that are self-explanatory.
+If you create a new JavaScript file, please add at least some documentation that explains the usage and scope of the file. You can omit documentation for methods that are self-explanatory.
 
 ### Git ###
 
