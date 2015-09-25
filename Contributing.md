@@ -9,7 +9,7 @@ After forking the repository you must execute the following command:
     `npm install && npm run fast-setup && npm run gen-apidoc`.
 
 This will generate the necessary configuration files for running and testing the module.
-In order to check if everything works properly you must have [MongoDB](https://www.mongodb.org/) daemon running and only then execute `npm test`. If all tests have successfully passed, you can launch the service with `npm start` and check out `http://localhost:3300`. 
+In order to check if everything works properly you must have [MongoDB](https://www.mongodb.org/) daemon running and only then execute `npm test`. If all tests have successfully passed, you can launch the service with `npm start` and check out `http://localhost:3300` (`3300` is the port by default). All default values can be changed in the fast-setup.
 
 You should take a look at a more detailed [deployment guide](https://github.com/e-ucm/rage-analytics-backend/wiki/Deployment).
 
