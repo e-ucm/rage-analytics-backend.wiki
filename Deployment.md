@@ -66,6 +66,6 @@ There are two ways to do this:
 
 `npm start`
 
-Starts the service, check it out at http://localhost:3300/. You can start using the RESTful API provided by this module, such as the [collector](http://e-ucm.github.io/rage-analytics-backend/#api-Collector), [games](http://e-ucm.github.io/rage-analytics-backend/#api-Games) and [sessions](http://e-ucm.github.io/rage-analytics-backend/#api-Sessions) interface.
+Starts the service, check it out at `http://localhost:3300/`. You can start using the RESTful API provided by this module, such as the [collector](http://e-ucm.github.io/rage-analytics-backend/#api-Collector), [games](http://e-ucm.github.io/rage-analytics-backend/#api-Games) and [sessions](http://e-ucm.github.io/rage-analytics-backend/#api-Sessions) interface.
 
 Congratulations, you've finished deploying rage-analytics-backend module!
