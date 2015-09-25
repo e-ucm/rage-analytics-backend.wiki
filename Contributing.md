@@ -27,7 +27,7 @@ If you work with rage-analytics-backend code, we require you to use the [JSHint 
 
 ### Code Style ###
 
-We mostly follow the usual [Node Java Script Style](https://github.com/felixge/node-style-guide#use-slashes-for-comments), and so should you.
+We mostly follow the usual [Node Java Script Style](https://github.com/felixge/node-style-guide#nodejs-style-guide), and so should you.
 
 A few things we'd rather not like to see:
 
