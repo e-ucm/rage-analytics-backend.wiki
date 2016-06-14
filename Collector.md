@@ -26,7 +26,7 @@ _Response_:
 1. **POST `/api/collector/track`**: This API call should be invoked after the first one has returned successfully with
 an `authToken`. This API call can be invoked every time new data must be sent to the server and analyzed. The tracking data must be sent inside the body of this API call. The format expected by the body of this API cal
 
-
+Note that the [rage-analytics Backend](https://github.com/e-ucm/rage-analytics-backend) expects xAPI Statements as `body` of this API call. The [xAPI tracking model] (https://github.com/e-ucm/xapi-seriousgames/blob/master/Tracking%20Model.md) that the backend expects is composed of [Completables](https://github.com/e-ucm/xapi-seriousgames/blob/master/Tracking%20Model.md#1341-completable), [Reachables](https://github.com/e-ucm/xapi-seriousgames/blob/master/Tracking%20Model.md#1341-reachable), [Variables](https://github.com/e-ucm/xapi-seriousgames/blob/master/Tracking%20Model.md#1342-variables) and [Alternatives](https://github.com/e-ucm/xapi-seriousgames/blob/master/Tracking%20Model.md#1343-alternatives).
 
 
 
