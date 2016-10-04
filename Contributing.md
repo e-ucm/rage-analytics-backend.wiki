@@ -19,11 +19,11 @@ If you modify a public API, or add a new one, make sure to correctly document th
 
 Don't forget to add the proper tests to the recent changes and additions. Our tests are located in [/tests](https://github.com/e-ucm/rage-analytics-backend/tree/master/test) folder and are executed using [mocha](https://mochajs.org/) and [shouldjs](http://shouldjs.github.io/).
 
-Keep in mind that rage-analytics-backend is lincesed under the [Apache 2.0 license](http://en.wikipedia.org/wiki/Apache_License) before you decide to do code contributions.
+Keep in mind that rage-analytics-backend is licensed under the [Apache 2.0 license](http://en.wikipedia.org/wiki/Apache_License) before you decide to do code contributions.
 
 ### JSHint ###
 
-If you work with rage-analytics-backend code, we require you to use the [JSHint rules](https://github.com/e-ucm/rage-analytics-backend/blob/master/.jshintrc) located in the root directory of the repository. With WebStorm you can easily enable [JSHint checking](https://www.jetbrains.com/webstorm/help/using-javascript-code-quality-tools.html#d228115e199). You can also execute `npm run lint` to do a fast check and see if everything is ok before sending us the pull request, though `npm test` is preferred.
+If you work with rage-analytics-backend code, we require you to use the [JSHint rules](https://github.com/e-ucm/rage-analytics-backend/blob/master/.jshintrc) located in the root directory of the repository. With WebStorm you can easily enable [JSHint checking](https://www.jetbrains.com/webstorm/help/using-javascript-code-quality-tools.html#d228115e199). You can also execute `npm run lint` to do a fast check and see if everything works before sending us the pull request, though `npm test` is preferred.
 
 ### Code Style ###
 
@@ -44,6 +44,6 @@ If you create a new JavaScript file, please add at least some documentation that
 
 Pull requests for the master repository will be checked by at least one core contributor before inclusion. We may reject your pull requests to master if we do not deem them to be ready or fitting. Please don't take offense in that case. We need to make sure things stay somewhat sane and stable.
 
-rage-analytics-backend uses a forked public project methodology. [Here is a concise tutorial](https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project#Forked-Public-Project) to help you get aquainted with the relevant Git commands for this project type. 
+rage-analytics-backend uses a forked public project methodology. [Here is a concise tutorial](https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project#Forked-Public-Project) to help you get acquainted with the relevant Git commands for this project type. 
 
 Before you leave check out this [Programming Best Practices Quotes](https://github.com/thomasdavis/best-practices) for developers from around the web.
