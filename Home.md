@@ -1,5 +1,6 @@
 Welcome to the rage-analytics-backend wiki!
 
-* [Read more about Rage Analytics environment](https://github.com/e-ucm/rage-analytics)
 * [[Contributing]]
 * [[Deployment]]
+
+More information can be found at the [Rage-analytics wiki](https://github.com/e-ucm/rage-analytics/wiki).
