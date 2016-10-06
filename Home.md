@@ -1,6 +1,5 @@
 Welcome to the rage-analytics-backend wiki!
 
+* [Back-end Overview](https://github.com/e-ucm/rage-analytics/wiki/Back-end-Overview)
 * [[Contributing]]
 * [[Deployment]]
-
-More information can be found at the [Rage-analytics wiki](https://github.com/e-ucm/rage-analytics/wiki).
