@@ -20,6 +20,9 @@ You might also want to check out the [Mongoose documentation](http://mongoosejs.
 
 Used as the base technology of this module. Go to its [download](https://nodejs.org/en/download/) page and follow the steps described there. This should have installed also the [Node Package Manager (npm)](https://www.npmjs.com/) needed to continue with the next steps.
 
+##### Node-gyp #####
+
+We depend on the module 'node-gyp' for NodeJS. More information about **[instalation](https://github.com/nodejs/node-gyp#installation)**
 
 ### Deployment commands ###
 
@@ -37,7 +40,10 @@ Will automatically download and install all the aditional [dependencies](https:/
 
 #### Setup ####
 
+- Linux
 `npm run fast-setup`
+- Windows
+`npm run fast-setup-win`
 
 `fast-setup` will create the `config.js` and `config-test.js` files with this [default values](https://github.com/e-ucm/rage-analytics-backend/blob/master/config-values.js). These files are required for launching and running tests, more info. can be found [here](https://github.com/e-ucm/rage-analytics-backend/blob/master/config-values.js#L3).
 
@@ -47,7 +53,10 @@ If you are interested in a more advanced configuration process, you can manually
 
 #### Test ####
 
+- Linux
 `npm test`
+- Windows
+`npm run test-win`
 
 It's a good practice to run this command before deploying the service. If every test has passed successfully you can follow with the next step (registering the application).
 
