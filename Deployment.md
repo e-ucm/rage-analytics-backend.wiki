@@ -51,6 +51,11 @@ You may also be interested into `npm run setup` for a CLI interactive step by st
 
 If you are interested in a more advanced configuration process, you can manually create two files (`config.js` and `config-test.js`) with the following [content](https://github.com/e-ucm/rage-analytics-backend/blob/master/config-example.js). Do this only if you know what you are configuring since this can create conflicts between the values of the two files, which will result into strange behaviors when launching the application or running the tests.
 
+#### Routes ####
+
+To automatically register the frontend module behind the A2 module run: `npm run roles-setup`
+(Please notice that [A2](https://github.com/e-ucm/a2) must be up and running for this to work)
+
 #### Test ####
 
 - Linux
